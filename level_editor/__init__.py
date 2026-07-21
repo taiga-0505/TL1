@@ -13,6 +13,10 @@ from .ui import (
     OBJECT_PT_file_name,
     OBJECT_PT_collider,
 )
+from .disabled import (
+    MYADDON_OT_add_disabled,
+    OBJECT_PT_disabled,
+)
 from .draw import DrawCollider
 
 
@@ -45,6 +49,8 @@ classes = (
     MYADDON_OT_add_collider,
     OBJECT_PT_collider,
     MYADDON_OT_toggle_collider,
+    MYADDON_OT_add_disabled,
+    OBJECT_PT_disabled,
 )
 
 # アドオン有効化時コールバック

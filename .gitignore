@@ -1,4 +1,14 @@
+# Ignore Python cache
 __pycache__/
-.vscode/
 *.pyc
+
+# Ignore VSCode settings
+.vscode/
 *.code-workspace
+
+# Other common ignore patterns
+*.log
+*.tmp
+
+# Ignore Reference files
+Reference/

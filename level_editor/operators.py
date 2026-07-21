@@ -158,6 +158,10 @@ class MYADDON_OT_export_scene(bpy.types.Operator, bpy_extras.io_utils.ExportHelp
             collider["size"] = (size[0], size[2], size[1])
             json_object["collider"] = collider
             
+        # カスタムプロパティ 'disabled'
+        if "disabled" in object:
+            json_object["disabled"] = bool(object["disabled"])
+            
         # 1個分のjsonオブジェクトを親オブジェクトに登録
         data_parent.append(json_object)
         
