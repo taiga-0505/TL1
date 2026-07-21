@@ -21,6 +21,10 @@ from .player_spawn import (
     MYADDON_OT_add_player_spawn,
     OBJECT_PT_player_spawn,
 )
+from .enemy_spawn import (
+    MYADDON_OT_add_enemy_spawn,
+    OBJECT_PT_enemy_spawn,
+)
 from .draw import DrawCollider
 
 
@@ -57,6 +61,8 @@ classes = (
     OBJECT_PT_disabled,
     MYADDON_OT_add_player_spawn,
     OBJECT_PT_player_spawn,
+    MYADDON_OT_add_enemy_spawn,
+    OBJECT_PT_enemy_spawn,
 )
 
 # アドオン有効化時コールバック

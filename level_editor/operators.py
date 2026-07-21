@@ -125,6 +125,8 @@ class MYADDON_OT_export_scene(bpy.types.Operator, bpy_extras.io_utils.ExportHelp
         # オブジェクト種類
         if "player_spawn" in object:
             json_object["type"] = "PlayerSpawn"
+        elif "enemy_spawn" in object:
+            json_object["type"] = "EnemySpawn"
         else:
             json_object["type"] = object.type
         # オブジェクト名
