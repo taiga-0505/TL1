@@ -123,7 +123,10 @@ class MYADDON_OT_export_scene(bpy.types.Operator, bpy_extras.io_utils.ExportHelp
         # シーンのオブジェクト1個分のjsonオブジェクト生成
         json_object = dict()
         # オブジェクト種類
-        json_object["type"] = object.type
+        if "player_spawn" in object:
+            json_object["type"] = "PlayerSpawn"
+        else:
+            json_object["type"] = object.type
         # オブジェクト名
         json_object["name"] = object.name
         
