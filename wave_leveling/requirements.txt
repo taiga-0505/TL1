@@ -1,0 +1,11 @@
+pydub
+matplotlib
+customtkinter
+pyloudnorm
+soundfile
+pymusiclooper
+numpy
+scipy
+sounddevice
+tkinterdnd2
+pillow

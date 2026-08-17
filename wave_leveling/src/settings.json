@@ -1,0 +1,15 @@
+{
+  "trim_mode": "前後カット",
+  "output_format": "wav",
+  "mp3_bitrate": "192",
+  "fade_duration_ms": 50,
+  "include_subfolders": true,
+  "same_dir_output": true,
+  "silence_thresh": -40,
+  "min_silence_len": 100,
+  "high_pass_freq": 0,
+  "normalize_mode": "ピーク",
+  "noise_gate_thresh": 0,
+  "target_dbfs": -3.0,
+  "target_lufs": -14.0
+}
